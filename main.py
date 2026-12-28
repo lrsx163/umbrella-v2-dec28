@@ -1,3 +1,11 @@
+"""Issued by the Coast Guard.
+
+The umbrella's defence rests on a mismatch of expectations: a six-dollar
+gas-station purchase was treated, in a sideways gust, like rescue-grade
+equipment. That near-reasonable complaint is the whole joke, kept to one
+sentence so the punchline lands without explanation.
+"""
+
 import os
 
 ENTRY = (
